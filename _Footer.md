@@ -1,1 +1,1 @@
-Commemorative? First release
+Welcome to the Embeddium Unofficial Japanese Translate wiki!
