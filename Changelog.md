@@ -1,1 +1,1 @@
-This is a Changlog.
+This is a Changelog.
