@@ -1,1 +1,0 @@
-Welcome to the Embeddium Unofficial Japanese Translate wiki!
